@@ -1,0 +1,11 @@
+name: VeinMiner
+description: $description
+version: '${version}'
+
+main: net.ody.veinMiner.VeinMiner
+loader: net.ody.veinMiner.VeinMinerLoader
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ .ody ]
+website: https://github.com/ombre77/VeinMiner
